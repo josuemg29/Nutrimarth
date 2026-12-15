@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Libreta de cuentas con lápiz"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M52 40H164V150H52Z" fill="#fffdf6"/>
+<path d="M52 40H164V150H52Z"/>
+<path d="M64 40V150" stroke="#D71476" stroke-width="1"/>
+<path d="M72 62H150M72 76H150M72 90H150M72 104H150M72 118H150M72 132H150" stroke-width=".6"/>
+<path d="M76 60h30M76 74h40M76 88h26M76 102h34" stroke-width="1"/>
+<path d="M130 60h16M126 74h20M134 88h12M128 102h18" stroke-width="1"/>
+<path d="M126 118h20" stroke-width="2"/>
+<path d="M150 150 L186 58 L196 62 L160 154 L148 160Z" fill="#B4CA34" fill-opacity=".5"/><path d="M150 150 L186 58 L196 62 L160 154 L148 160Z"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

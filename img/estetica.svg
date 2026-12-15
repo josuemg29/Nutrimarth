@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Jarrón con ramas y flores"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M84 150 C76 118 80 96 96 86 H124 C140 96 144 118 136 150Z" fill="#fffdf6"/>
+<path d="M84 150 C76 118 80 96 96 86 H124 C140 96 144 118 136 150Z" fill="url(#hl)" opacity=".7"/>
+<path d="M84 150 C76 118 80 96 96 86 H124 C140 96 144 118 136 150Z"/>
+<path d="M96 86 C96 78 124 78 124 86"/>
+<path d="M110 84 C108 60 98 48 86 40 M110 84 C114 60 126 46 140 38 M110 84 C110 64 112 46 110 26"/>
+<path d="M98.0 58.0 Q91.4 46.1 75.5 45.0 Q84.4 58.2 98.0 58.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M98.0 58.0 Q84.4 58.2 75.5 45.0Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M98.0 58.0 Q91.4 46.1 75.5 45.0 Q84.4 58.2 98.0 58.0Z"/><path d="M98.0 58.0 L75.5 45.0" stroke-width=".8"/><path d="M122.0 56.0 Q135.6 56.2 144.5 43.0 Q128.6 44.1 122.0 56.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M122.0 56.0 Q128.6 44.1 144.5 43.0Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M122.0 56.0 Q135.6 56.2 144.5 43.0 Q128.6 44.1 122.0 56.0Z"/><path d="M122.0 56.0 L144.5 43.0" stroke-width=".8"/><path d="M110.0 46.0 Q114.2 35.2 106.2 24.3 Q102.4 37.3 110.0 46.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M110.0 46.0 Q102.4 37.3 106.2 24.3Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M110.0 46.0 Q114.2 35.2 106.2 24.3 Q102.4 37.3 110.0 46.0Z"/><path d="M110.0 46.0 L106.2 24.3" stroke-width=".8"/><path d="M90.0 44.0 Q82.2 36.5 70.3 40.5 Q80.1 48.3 90.0 44.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M90.0 44.0 Q80.1 48.3 70.3 40.5Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M90.0 44.0 Q82.2 36.5 70.3 40.5 Q80.1 48.3 90.0 44.0Z"/><path d="M90.0 44.0 L70.3 40.5" stroke-width=".8"/><path d="M134.0 42.0 Q143.9 46.3 153.7 38.5 Q141.8 34.5 134.0 42.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M134.0 42.0 Q141.8 34.5 153.7 38.5Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M134.0 42.0 Q143.9 46.3 153.7 38.5 Q141.8 34.5 134.0 42.0Z"/><path d="M134.0 42.0 L153.7 38.5" stroke-width=".8"/>
+<circle cx="110" cy="24" r="9" fill="#D71476" fill-opacity=".8"/><circle cx="110" cy="24" r="9"/><circle cx="110" cy="24" r="3" fill="#B4CA34"/>
+<circle cx="84" cy="38" r="6" fill="#D71476" fill-opacity=".5"/><circle cx="84" cy="38" r="6"/>
+<circle cx="142" cy="36" r="6" fill="#D71476" fill-opacity=".5"/><circle cx="142" cy="36" r="6"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

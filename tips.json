@@ -1,0 +1,55 @@
+{
+  "fecha": "2026-12-14",
+  "adultoMayor": {
+    "consejos": [
+      {
+        "titulo": "Proteína en cada tiempo de comida",
+        "texto": "Con la edad se pierde músculo más fácil. Incluir un poco de proteína en desayuno, almuerzo y cena (huevo, queso, frijoles, pollo, pescado o leche) ayuda a mantener la fuerza. Si a su familiar le cuesta masticar, el picadillo con carne molida o el huevo suave son buenas opciones."
+      },
+      {
+        "titulo": "Agua aunque no haya sed",
+        "texto": "La sensación de sed disminuye con los años. Ofrezca líquidos durante el día en tazas pequeñas: agua, agua dulce tibia sin mucho azúcar, sopas o frescos naturales. Orinar oscuro o estar más confundido de lo normal puede ser señal de deshidratación: consulte a su médico."
+      },
+      {
+        "titulo": "Si ya no quiere comer, no es su culpa",
+        "texto": "La falta de apetito es común en el adulto mayor. Porciones pequeñas y más seguidas, platos con color y comer acompañado suelen ayudar. Si nota pérdida de peso sin buscarla, es momento de una valoración nutricional."
+      }
+    ],
+    "glp1": [
+      {
+        "titulo": "GLP-1 después de los 60: cuidar el músculo primero",
+        "texto": "Si su médico le indicó un medicamento GLP-1, al bajar de peso también se puede perder músculo, y en el adulto mayor eso aumenta el riesgo de caídas. Priorizar la proteína y moverse con ejercicios de fuerza suaves es clave. El medicamento lo indica y ajusta su médico."
+      },
+      {
+        "titulo": "Comer poco, pero comer bien",
+        "texto": "Con GLP-1 el apetito baja mucho. Cada bocado cuenta: empiece el plato por la proteína y no se salte comidas. Si hay vómitos persistentes o no logra tomar líquidos, avise a su médico de inmediato."
+      }
+    ]
+  },
+  "adultos": {
+    "consejos": [
+      {
+        "titulo": "Arma tu plato sin prohibirte nada",
+        "texto": "Medio plato de verduras, un cuarto de proteína y un cuarto de arroz, tortilla, papa o plátano. El gallo pinto sí cabe en una alimentación saludable: lo importante es la porción y lo que lo acompaña."
+      },
+      {
+        "titulo": "El músculo también se alimenta",
+        "texto": "Si entrenas o quieres verte y sentirte más fuerte, reparte la proteína durante el día en lugar de concentrarla en la cena. Un huevo en el desayuno o un yogur en la merienda hacen diferencia."
+      },
+      {
+        "titulo": "Fibra para tu digestión",
+        "texto": "Frijoles, avena, frutas con cáscara y verduras ayudan a tu digestión y a sentirte satisfecho por más tiempo. Aumenta la fibra poco a poco y acompáñala con suficiente agua."
+      }
+    ],
+    "glp1": [
+      {
+        "titulo": "Con GLP-1, la proteína va primero",
+        "texto": "Cuando comes poco, empieza tu plato por la proteína (pollo, pescado, huevo, frijoles, queso). Así ayudas a que el peso que bajas sea grasa y no músculo. La dosis y el medicamento los define tu médico."
+      },
+      {
+        "titulo": "Náuseas: porciones pequeñas y sin prisa",
+        "texto": "Comer despacio, detenerte al sentirte satisfecho y preferir comidas menos grasosas suele ayudar con las náuseas. Toma agua a sorbos durante el día. Si las náuseas no te dejan comer ni beber, consulta a tu médico."
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Cinta métrica enrollada"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<circle cx="96" cy="102" r="42" fill="#B4CA34" fill-opacity=".45"/><circle cx="96" cy="102" r="42" fill="url(#hl)" stroke="none" opacity=".6"/><circle cx="96" cy="102" r="42"/>
+<circle cx="96" cy="102" r="12" fill="#fffdf6"/><circle cx="96" cy="102" r="12"/>
+<path d="M128 128 C150 142 170 140 196 124 L200 134 C174 152 148 154 124 138Z" fill="#fffdf6"/>
+<path d="M128 128 C150 142 170 140 196 124 L200 134 C174 152 148 154 124 138Z"/>
+<path d="M140 136l2 -5M150 140l1 -6M160 141l1 -5M170 140l0 -6M180 137l-1 -5M190 132l-1 -5" stroke-width=".8"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Olla humeante con cucharón"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M50 80H170L162 148H58Z" fill="#D71476" fill-opacity=".5"/><path d="M110 80H170L162 148H110Z" fill="url(#h)" stroke="none" opacity=".6"/><path d="M50 80H170L162 148H58Z"/>
+<path d="M44 80H176"/><path d="M50 92 H34 M170 92H186" stroke-width="3"/>
+<path d="M140 80 L176 24" stroke-width="3"/><ellipse cx="180" cy="20" rx="8" ry="5" transform="rotate(-55 180 20)"/>
+<path d="M80 70 c-6 -10 6 -14 0 -24 M104 68 c-6 -10 6 -14 0 -24 M126 70 c-6 -10 6 -14 0 -24" stroke-width="1"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

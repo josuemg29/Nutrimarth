@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Fachada de una clínica con columnas"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M40 150V70H180V150" fill="#fffdf6"/>
+<path d="M30 72 110 40 190 72Z" fill="#B4CA34" fill-opacity=".45"/><path d="M30 72 110 40 190 72Z"/>
+<rect x="40" y="72" width="140" height="10" fill="url(#hl)"/>
+<path d="M58 82V150M82 82V150M138 82V150M162 82V150" />
+<path d="M54 82V150M86 82V150M134 82V150M166 82V150" stroke-width=".6"/>
+<rect x="98" y="104" width="24" height="46" fill="url(#h)"/>
+<path d="M104 56h12M110 50v12" stroke="#D71476" stroke-width="3"/>
+<path d="M30 150h160" stroke-width="1.8"/><path d="M26 156h168" stroke-width=".8"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

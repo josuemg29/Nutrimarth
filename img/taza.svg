@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Taza de café sobre su plato"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M64 76H148C148 120 132 142 106 142C80 142 64 120 64 76Z" fill="#fffdf6"/>
+<path d="M106 76H148C148 120 132 142 106 142Z" fill="url(#hl)" stroke="none"/>
+<path d="M64 76H148C148 120 132 142 106 142C80 142 64 120 64 76Z"/>
+<path d="M148 90c22 0 22 30 -4 32"/>
+<path d="M74 100c20 8 44 8 64 0" stroke="#D71476" stroke-width="3"/>
+<ellipse cx="106" cy="148" rx="60" ry="8" fill="#B4CA34" fill-opacity=".45"/><ellipse cx="106" cy="148" rx="60" ry="8"/>
+<path d="M92 64c-6 -10 6 -14 0 -24 M116 64c-6 -10 6 -14 0 -24" stroke-width="1"/>
+<path d="M30 150 C30 136 44 134 46 146" fill="#e7c78f"/><path d="M26 152h28"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

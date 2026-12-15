@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NutriMarth</title>
+<meta name="claude:search" content="Sitio web moderno y luminoso de una consulta de nutrición con retrato de la nutricionista, al estilo de una clínica: título grande en dos tonos, tarjeta para escribir por WhatsApp a cada sede, fila de servicios con íconos que se despliegan, banda para centros de adulto mayor, consejos del día con tips de GLP-1, datos destacados, currículum breve y pie de página con contactos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--mag:#D71476;--lima:#B4CA34;--olive:#3B4A16;--olive2:#6E8A1E;--bg:light-dark(#ffffff,#15170f);--tint:light-dark(#F3F6E4,#1f2414);--tint2:light-dark(#E7EECB,#2a3119);--rosa:light-dark(#FBEAF1,#35172a);--card:light-dark(#ffffff,#1c2013);--ink:light-dark(#26310c,#eef2dc);--body:light-dark(#575756,#c9ccbb);--line:light-dark(#e6eacf,#353b24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Nunito,system-ui,sans-serif;color:var(--ink);font-weight:900;line-height:1.08;margin:0 0 .35em;letter-spacing:-.01em}
+h2{font-size:clamp(30px,3.6vw,42px)}h3{font-size:20px;font-weight:800}
+p{margin:0 0 1em;max-width:62ch}a{color:var(--mag)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:12px 24px;border-radius:999px;background:var(--olive);color:#fff;font-weight:800;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn::after{content:"→";font-weight:700}
+.btn.wa{background:var(--mag)}
+.btn.ghost{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line),0 4px 14px rgba(59,74,22,.08)}
+.btn.ghost::after,.btn.noarrow::after{content:none}
+.btn:hover{filter:brightness(1.08)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--lima);outline-offset:2px}
+.ic{width:58px;height:58px;border-radius:50%;background:var(--tint2);display:grid;place-items:center;flex:none;color:var(--olive)}
+:root:not([data-theme=light]) .ic{color:light-dark(#3B4A16,#d6e48a)}
+.ic svg{width:28px;height:28px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:light-dark(rgba(255,255,255,.94),rgba(21,23,15,.94));backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;min-height:76px}
+.logo{background:#fff;border-radius:12px;padding:4px 8px;display:block}
+.logo img{height:40px;width:auto;display:block}
+.nav ul{display:flex;gap:2px;list-style:none;margin:0 auto;padding:0;overflow-x:auto;scrollbar-width:none}
+.nav li{flex:none}
+.nav ul a{display:block;padding:10px 13px;color:var(--ink);font-weight:700;font-size:15.5px;text-decoration:none;white-space:nowrap;border-radius:999px}
+.nav ul a:hover{background:var(--tint)}
+.nav .btn{flex:none;min-height:46px;padding:8px 20px;font-size:15px}
+@media(max-width:1060px){.nav{flex-wrap:wrap;gap:4px 12px;padding-block:8px}.nav ul{order:3;width:100%;margin:0}.nav .btn{margin-left:auto}}
+@media(max-width:440px){.nav .btn::after{content:none}.nav .btn{padding:8px 16px}}
+</style>
+<header>
+  <nav class="wrap nav" aria-label="Principal">
+    <a class="logo" href="#inicio"><img src="logo.png" alt="NutriMarth"></a>
+    <ul>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#centros">Centros de adulto mayor</a></li>
+      <li><a href="#consejos">Consejos</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="#agendar"><span>Escríbame</span></a>
+  </nav>
+</header>
+
+<style>
+.hero{background:linear-gradient(100deg,var(--tint) 0%,var(--tint) 46%,var(--tint2) 100%);padding:46px 0 40px;overflow:hidden}
+.hero>.wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.75fr) minmax(0,.9fr);gap:24px;align-items:center}
+.kicker{color:var(--olive2);font-weight:800;font-size:15px;margin-bottom:14px}
+:root:not([data-theme=light]) .kicker{color:light-dark(#6E8A1E,#c8db62)}
+.hero h1{font-size:clamp(42px,4.9vw,66px);line-height:.98;margin-bottom:16px}
+.hero h1 span{display:block;color:var(--mag)}
+.hand{font-family:Caveat,cursive;font-size:30px;line-height:1;color:var(--olive2);transform:rotate(-6deg);display:inline-block;margin:0 0 14px 6px}
+.hero .lede{font-size:19px;color:var(--ink);opacity:.85;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.trust{display:flex;flex-wrap:wrap;gap:18px 26px;margin-top:30px;padding:0;list-style:none}
+.trust li{display:flex;align-items:center;gap:10px;font-weight:700;font-size:14.5px;color:var(--ink);line-height:1.25}
+.trust .ic{width:42px;height:42px;background:var(--card)}.trust .ic svg{width:22px;height:22px}
+.visual{position:relative;align-self:end;display:grid;place-items:end center;min-height:440px}
+.visual .disc{position:relative;width:100%;max-width:400px;aspect-ratio:4/5;border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--tint2),#dfe8b8);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.visual .me{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.visual .fruit{position:absolute;top:2%;right:-4%;width:34%;height:auto;filter:drop-shadow(0 8px 14px rgba(59,74,22,.15))}
+.badge{position:absolute;bottom:9%;left:-4%;background:var(--card);border-radius:16px;padding:10px 14px;box-shadow:0 10px 30px rgba(59,74,22,.14);display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);font-size:14.5px;line-height:1.2}
+.badge b{font-size:24px;color:var(--mag);font-family:Nunito,sans-serif}
+@media(max-width:1100px){.hero>.wrap{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}.book{grid-column:1/-1}}
+@media(max-width:760px){.hero>.wrap{grid-template-columns:minmax(0,1fr)}.visual{min-height:0}.visual .disc{max-width:320px}.badge{left:0}}
+</style>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Dra. Martha Murillo, nutricionista en Costa Rica</p>
+      <h1>Nutrición que se adapta <span>a su vida</span></h1>
+      <p class="hand">con cariño y con ciencia ♡</p>
+      <p class="lede">Para adultos mayores, sus familias y adultos que quieren comer mejor, cuidar su músculo o llevar su tratamiento con GLP-1 bien alimentados.</p>
+      <div class="cta">
+        <a class="btn wa" href="#agendar">Escríbame</a>
+        <a class="btn ghost" href="#servicios">Ver servicios</a>
+      </div>
+      <ul class="trust">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></span>Sin listas de<br>prohibidos</li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.2-6 5-6s5 2.7 5 6M13.5 20c0-2.6 1.6-4.6 3.5-4.6S20.5 17.4 20.5 20"/></svg></span>Adultos mayores<br>y adultos</li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19c0-8 6-14 16-15-1 10-7 16-15 16"/><path d="M4 20 13 11"/></svg></span>Comida tica<br>y casera</li>
+      </ul>
+    </div>
+    <div class="visual">
+      <div class="disc"><img class="me" src="img/martha.jpg" alt="Dra. Martha Murillo en su consultorio" width="720" height="740"></div>
+      <img class="fruit" src="img/pitahaya.svg" alt="" aria-hidden="true">
+      <div class="badge"><b>12</b><span>años en nutrición<br>del adulto mayor</span></div>
+    </div>
+
+    <style>
+    .book{background:var(--card);border-radius:24px;padding:26px;box-shadow:0 18px 50px rgba(59,74,22,.14);border:1px solid var(--line)}
+    .book .top{display:flex;gap:14px;align-items:center;margin-bottom:16px}
+    .book .top h2{font-size:26px;margin:0}
+    .book .top p{margin:0;font-size:14.5px}
+    .book label{display:block;font-weight:700;font-size:14px;color:var(--ink);margin:10px 0 5px}
+    .book input,.book select{width:100%;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font:16px "Nunito Sans",sans-serif;background:var(--bg);color:var(--ink)}
+    .book .btn{width:100%;margin-top:16px}
+    .book .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;margin-top:10px;border-radius:16px;background:var(--tint);border:1px solid var(--line);text-decoration:none;color:var(--ink);min-height:64px}
+    .book .row:hover{background:var(--tint2)}
+    .book .row b{display:block;font-size:16px}.book .row small{display:block;font-size:13.5px;color:var(--body)}
+    .book .row em{font-style:normal;font-weight:800;color:#fff;background:var(--mag);border-radius:999px;padding:8px 12px;white-space:nowrap;font-size:14.5px;flex:none}
+    .book .dest{font-size:13.5px;margin:10px 0 0;text-align:center}
+    </style>
+    <div class="book" id="agendar" aria-labelledby="bk-t">
+      <div class="top"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/><path d="M9 10h6M9 13h4"/></svg></span><div><h2 id="bk-t">Escríbame</h2><p>Le respondo personalmente y coordinamos su cita.</p></div></div>
+      <a class="row" href="https://wa.me/50687178956?text=Hola%20Dra.%20Martha%2C%20quisiera%20informaci%C3%B3n" target="_blank" rel="noopener"><span><b>Domicilio y centros</b><small>Dentro de la GAM</small></span><em>8717-8956</em></a>
+      <a class="row" href="https://wa.me/50683546444?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20la%20consulta%20de%20nutrici%C3%B3n%20con%20la%20Dra.%20Martha%20Murillo" target="_blank" rel="noopener"><span><b>Clínica Calle Real</b><small>Cartago, tel. 2552-6262</small></span><em>8354-6444</em></a>
+      <a class="row" href="https://wa.me/50660124334?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20la%20consulta%20de%20nutrici%C3%B3n%20con%20la%20Dra.%20Martha%20Murillo" target="_blank" rel="noopener"><span><b>Clínica Estética 360</b><small>San Pedro de Montes de Oca</small></span><em>6012-4334</em></a>
+      <p class="dest">Toque una opción para abrir WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.sec{padding:76px 0}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.shead p{margin:0}
+.svcs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.svc{background:var(--tint);border:1px solid var(--line);border-radius:20px;padding:24px 16px 20px;text-align:center;cursor:pointer;font:inherit;color:inherit;display:flex;flex-direction:column;align-items:center;gap:6px}
+.svc .ic{background:var(--card);margin-bottom:6px;box-shadow:0 0 0 6px var(--tint2)}
+.svc h3{margin:0;font-size:18.5px}
+.svc small{font-size:14.5px;line-height:1.35}
+.svc .more{margin-top:8px;font-weight:800;font-size:14px;color:var(--mag)}
+.svc:hover{background:var(--tint2)}
+.svc[aria-expanded=true]{background:var(--olive);border-color:var(--olive)}
+.svc[aria-expanded=true] h3,.svc[aria-expanded=true] small{color:#fff}
+.svc[aria-expanded=true] .more{color:var(--lima)}
+.detail{margin-top:16px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;display:grid;grid-template-columns:200px minmax(0,1fr);gap:28px;align-items:center;box-shadow:0 12px 34px rgba(59,74,22,.08)}
+.detail[hidden]{display:none}
+.detail .pic{background:var(--tint);border-radius:20px;padding:14px}
+.detail .pic img{width:100%;height:auto;display:block}
+.detail h3{font-size:26px}
+.detail ul{margin:0 0 14px;padding-left:20px}.detail li{margin-bottom:5px}
+.detail .cta{margin-top:6px}
+.note{font-size:14.5px;margin:10px 0 0}
+@media(max-width:1060px){.svcs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:640px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.detail{grid-template-columns:minmax(0,1fr)}.detail .pic{max-width:200px}}
+</style>
+<section class="sec" id="servicios">
+  <div class="wrap">
+    <div class="shead"><div><h2>Mis servicios</h2><p>Toque un servicio para ver qué incluye y dónde escribir.</p></div></div>
+    <div class="svcs" role="group" aria-label="Servicios">
+      <button class="svc" type="button" aria-expanded="false" aria-controls="d-dom"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg></span><h3>Consulta a domicilio</h3><small>Dentro de la GAM</small><span class="more">Ver más</span></button>
+      <button class="svc" type="button" aria-expanded="false" aria-controls="d-cr"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="17" rx="2"/><path d="M12 8v6M9 11h6M10 21v-3h4v3"/></svg></span><h3>Clínica Calle Real</h3><small>Adultos y adultos mayores, Cartago</small><span class="more">Ver más</span></button>
+      <button class="svc" type="button" aria-expanded="false" aria-controls="d-360"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span><h3>Clínica Estética 360</h3><small>Control de peso y nutrición del adulto</small><span class="more">Ver más</span></button>
+      <button class="svc" type="button" aria-expanded="false" aria-controls="d-cen"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V9l8-5 8 5v11"/><path d="M9 20v-6h6v6M9 10h.01M15 10h.01"/></svg></span><h3>Centros de adulto mayor</h3><small>Menús, presupuestos, valoraciones y capacitación</small><span class="more">Ver más</span></button>
+      <button class="svc" type="button" aria-expanded="false" aria-controls="d-glp"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></span><h3>Formación en GLP-1</h3><small>Nutrición durante el tratamiento</small><span class="more">Ver más</span></button>
+    </div>
+
+    <div class="detail" id="d-dom" hidden>
+      <div class="pic"><img src="img/casa.svg" alt="Ilustración de una casita"></div>
+      <div><h3>Consulta a domicilio</h3>
+        <p>Voy hasta su casa <strong>dentro de la GAM</strong>. Ideal para adultos mayores con movilidad limitada o familias que prefieren la consulta en el hogar.</p>
+        <ul><li>Valoración nutricional y medidas en casa</li><li>Orientación a la familia o al cuidador</li><li>Plan con comida tica y casera</li></ul>
+        <div class="cta"><a class="btn wa" href="https://wa.me/50687178956?text=Hola%20Dra.%20Martha%2C%20quiero%20agendar%20una%20consulta%20a%20domicilio" target="_blank" rel="noopener">WhatsApp 8717-8956</a></div>
+      </div>
+    </div>
+    <div class="detail" id="d-cr" hidden>
+      <div class="pic"><img src="img/clinica.svg" alt="Ilustración de la fachada de una clínica"></div>
+      <div><h3>Calle Real Clínica Médica</h3>
+        <p>400 m norte del Banco Nacional, El Tejar de El Guarco, Cartago. <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Calle%20Real%2C%20El%20Tejar%2C%20El%20Guarco%2C%20Cartago%2C%20Costa%20Rica" target="_blank" rel="noopener">Ver en el mapa</a></p>
+        <ul><li>Valoración nutricional y composición corporal</li><li>Alimentación para diabetes, presión alta o colesterol, como apoyo al tratamiento médico</li><li>Ganancia de músculo y relación sana con la comida</li><li>Acompañamiento nutricional con GLP-1</li></ul>
+        <div class="cta"><a class="btn wa" href="https://wa.me/50683546444?text=Hola%2C%20quiero%20una%20cita%20con%20la%20Dra.%20Martha%20Murillo%20(nutrici%C3%B3n)" target="_blank" rel="noopener">WhatsApp 8354-6444</a><a class="btn ghost" href="tel:+50625526262">Llamar 2552-6262</a></div>
+      </div>
+    </div>
+    <div class="detail" id="d-360" hidden>
+      <div class="pic"><img src="img/estetica.svg" alt="Ilustración de un jarrón con flores"></div>
+      <div><h3>Clínica Estética 360</h3>
+        <p>Ofiplaza del Este, San Pedro de Montes de Oca. <a href="https://www.google.com/maps/search/?api=1&query=Ofiplaza%20del%20Este%2C%20San%20Pedro%2C%20Montes%20de%20Oca%2C%20Costa%20Rica" target="_blank" rel="noopener">Ver en el mapa</a></p>
+        <ul><li>Control de peso con un plan realista, sin prohibiciones</li><li>Valoración nutricional y composición corporal</li><li>Mejorar la alimentación y ganar músculo</li><li>Acompañamiento nutricional con GLP-1</li></ul>
+        <div class="cta"><a class="btn wa" href="https://wa.me/50660124334?text=Hola%2C%20quiero%20una%20cita%20de%20nutrici%C3%B3n%20con%20la%20Dra.%20Martha%20Murillo" target="_blank" rel="noopener">WhatsApp 6012-4334</a></div>
+      </div>
+    </div>
+    <div class="detail" id="d-cen" hidden>
+      <div class="pic"><img src="img/olla.svg" alt="Olla con cucharón"></div>
+      <div><h3>Servicios para centros de adulto mayor</h3>
+        <ul><li><strong>Preparación de menú</strong> con texturas adaptadas y dietas especiales</li><li><strong>Presupuesto de cada menú</strong>, por residente y con lista de compras</li><li><strong>Valoraciones nutricionales</strong> de cada residente</li><li><strong>Capacitación a cocineros</strong>: porciones, texturas seguras e higiene</li></ul>
+        <div class="cta"><a class="btn ghost" href="#centros">Ver detalle</a></div>
+      </div>
+    </div>
+    <div class="detail" id="d-glp" hidden>
+      <div class="pic"><img src="img/bowl.svg" alt="Tazón con verduras, fruta y huevo"></div>
+      <div><h3>Acompañamiento nutricional con GLP-1</h3>
+        <p>Completé el <strong>Curso de Nutrición Clínica Aplicada al GLP-1</strong> (32 horas, Federación Nacional de Nutrición y Ciencia, México, 2026). Si su médico le indicó un GLP-1, le acompaño con la alimentación para:</p>
+        <ul><li>Cuidar el músculo mientras baja de peso</li><li>Comer bien aunque el apetito baje</li><li>Manejar náuseas o estreñimiento con la alimentación</li><li>Crear hábitos para cuando su médico suspenda el tratamiento</li></ul>
+        <p class="note">No indico ni ajusto medicamentos: eso lo define su médico.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.band{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,.7fr);gap:18px}
+.band .txt{background:var(--tint);border-radius:24px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center}
+.band .txt h2{font-size:clamp(28px,3vw,38px)}
+.band .mosaic{background:var(--tint2);border-radius:24px;padding:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.band .tile{background:var(--card);border-radius:18px;padding:14px 14px 16px;text-align:center}
+.band .tile img{width:100%;max-width:150px;height:auto}
+.band .tile h3{font-size:16.5px;margin:4px 0 2px}
+.band .tile p{font-size:14px;margin:0 auto;line-height:1.4}
+.band .side{background:var(--olive);border-radius:24px;padding:30px 26px;color:#e8edd0;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.band .side .hand{color:#d6e48a;transform:rotate(-4deg);font-size:34px;margin:0}
+.band .side p{margin:0}
+.band .side .btn{background:#fff;color:var(--olive)}
+@media(max-width:1000px){.band{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="centros" style="padding-top:10px">
+  <div class="wrap band">
+    <div class="txt">
+      <p class="kicker">Para hogares, residencias y centros diurnos</p>
+      <h2>Que cada residente coma bien</h2>
+      <p>Menús que el personal puede preparar y que el presupuesto puede sostener, con seguimiento del estado nutricional de cada persona.</p>
+      <div class="cta"><a class="btn" href="https://wa.me/50687178956?text=Hola%20Dra.%20Martha%2C%20escribo%20de%20un%20centro%20de%20adulto%20mayor%20y%20quiero%20informaci%C3%B3n" target="_blank" rel="noopener">Solicitar información</a></div>
+    </div>
+    <div class="mosaic">
+      <div class="tile"><img src="img/plato.svg" alt="Plato servido"><h3>Preparación de menú</h3><p>Texturas adaptadas y dietas especiales</p></div>
+      <div class="tile"><img src="img/libreta.svg" alt="Libreta de cuentas"><h3>Presupuesto de cada menú</h3><p>Por residente, con lista de compras</p></div>
+      <div class="tile"><img src="img/cinta.svg" alt="Cinta métrica"><h3>Valoraciones nutricionales</h3><p>De cada residente, con recomendaciones</p></div>
+      <div class="tile"><img src="img/olla.svg" alt="Olla con cucharón"><h3>Capacitación a cocineros</h3><p>Porciones, texturas seguras e higiene</p></div>
+    </div>
+    <div class="side">
+      <p class="hand">Desde 2014 con adultos mayores</p>
+      <p>Trabajo como nutricionista en residencias para adulto mayor desde 2014: menús terapéuticos, capacitación de cuidadores y cuidados paliativos.</p>
+      <a class="btn" href="#sobre-mi">Conocer mi experiencia</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.consejos{background:var(--tint)}
+.tabs{display:inline-flex;gap:6px;background:var(--card);padding:6px;border-radius:999px;border:1px solid var(--line);margin-bottom:26px;max-width:100%;flex-wrap:wrap}
+.tabs button{font:800 16px "Nunito Sans",sans-serif;min-height:46px;padding:8px 24px;border:0;border-radius:999px;background:transparent;color:var(--body);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--olive);color:#fff}
+.panel[hidden]{display:none}
+.day{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:14px}
+.day h3{margin:0;font-size:24px}.day small{font-weight:700;color:var(--mag)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.tip{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
+.tip h4{font-size:18.5px;margin:0 0 8px}
+.tip p{margin:0;font-size:16px}
+.glp{margin-top:22px;background:var(--rosa);border-radius:24px;padding:22px}
+.glp h3{color:var(--mag);font-size:22px}
+.side2{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.side2 li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14.5px;color:var(--ink)}
+</style>
+<section class="sec consejos" id="consejos">
+  <div class="wrap">
+    <span id="adultos-mayores"></span><span id="adultos"></span>
+    <div class="shead"><div><h2>Consejos del día</h2><p>Consejos nuevos cada día, con tips para quienes llevan tratamiento con GLP-1.</p></div></div>
+    <div class="tabs" role="tablist" aria-label="Elija una sección">
+      <button role="tab" id="t-am" aria-controls="p-am" aria-selected="true">Adultos mayores</button>
+      <button role="tab" id="t-ad" aria-controls="p-ad" aria-selected="false" tabindex="-1">Adultos</button>
+    </div>
+    <div class="panel" id="p-am" role="tabpanel" aria-labelledby="t-am">
+      <ul class="side2"><li>Apetito y peso</li><li>Músculo y fuerza</li><li>Masticar y tragar</li><li>Diabetes y presión alta</li><li>Guía para cuidadores</li></ul>
+      <div class="day"><h3>Consejos de hoy</h3><small class="fecha"></small></div>
+      <div class="cards" id="am-tips"></div>
+      <div class="glp"><h3>Con tratamiento GLP-1</h3><div class="cards" id="am-glp"></div>
+        <p class="note">No indico ni ajusto medicamentos: el tratamiento lo define su médico.</p></div>
+    </div>
+    <div class="panel" id="p-ad" role="tabpanel" aria-labelledby="t-ad" hidden>
+      <ul class="side2"><li>Alimentación y energía</li><li>Ganar músculo</li><li>Control de peso sostenible</li><li>Relación con la comida</li></ul>
+      <div class="day"><h3>Consejos de hoy</h3><small class="fecha"></small></div>
+      <div class="cards" id="ad-tips"></div>
+      <div class="glp"><h3>Con tratamiento GLP-1</h3><div class="cards" id="ad-glp"></div>
+        <p class="note">El medicamento lo indica y ajusta tu médico; yo te acompaño con la alimentación.</p></div>
+    </div>
+    <p class="note" style="margin-top:22px">Información general que no reemplaza una consulta. Cada persona es distinta.</p>
+  </div>
+</section>
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--card);border:1px solid var(--line);border-radius:24px;margin-top:-34px;position:relative;box-shadow:0 14px 40px rgba(59,74,22,.08)}
+.stat{display:flex;align-items:center;gap:14px;padding:24px 22px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font:900 28px/1 Nunito,sans-serif;color:var(--ink)}
+.stat span{font-size:14.5px;line-height:1.3;display:block;margin-top:4px}
+@media(max-width:960px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}}
+@media(max-width:520px){.stats{grid-template-columns:minmax(0,1fr)}.stat+.stat{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<div class="wrap" style="position:relative;z-index:2">
+  <div class="stats">
+    <div class="stat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>12 años</b><span>en nutrición del adulto mayor</span></div></div>
+    <div class="stat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10Z"/><circle cx="12" cy="11" r="2.2"/></svg></span><div><b>2 clínicas</b><span>Cartago y San Pedro, más domicilio en la GAM</span></div></div>
+    <div class="stat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-5 9 5-9 5Z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></span><div><b>32 horas</b><span>de formación en nutrición clínica con GLP-1</span></div></div>
+    <div class="stat"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10Z"/></svg></span><div><b>Sin prohibir</b><span>planes realistas con su comida de siempre</span></div></div>
+  </div>
+</div>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:44px;align-items:start}
+.portrait{position:relative;margin:0}
+.portrait img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 18px 40px rgba(59,74,22,.16)}
+.portrait .hand{position:absolute;bottom:-18px;left:18px;margin:0;font-size:30px;background:var(--card);padding:4px 18px;border-radius:999px;box-shadow:0 8px 20px rgba(59,74,22,.12);transform:rotate(-3deg)}
+.cv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.cv>div{background:var(--tint);border-radius:20px;padding:20px}
+.cv h3{color:var(--mag);font-size:18px}
+.cv ul{list-style:none;padding:0;margin:0}
+.cv li{padding:9px 0;border-top:1px solid var(--line)}
+.cv li:first-child{border-top:0;padding-top:0}
+.cv b{display:block;color:var(--ink);font-size:15.5px;line-height:1.3}
+.cv span{display:block;font-size:14px;line-height:1.4}
+@media(max-width:1000px){.cv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){.about .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:300px}}
+</style>
+<section class="sec about" id="sobre-mi">
+  <div class="wrap">
+    <div class="portrait"><img src="img/martha.jpg" alt="Retrato de la Dra. Martha Murillo" width="720" height="740"><p class="hand">Dra. Martha Murillo</p></div>
+    <div>
+      <p class="kicker">Sobre mí</p>
+      <h2>Escuchar primero, no prohibir</h2>
+      <p style="font-size:18.5px;color:var(--ink)">Soy nutricionista con 12 años de experiencia en nutrición del adulto mayor y formación en nutrición clínica aplicada al GLP-1. Construyo con usted un plan que pueda cumplir con la comida de todos los días.</p>
+      <div class="cv" aria-label="Currículum breve">
+        <div>
+          <h3>Formación</h3>
+          <ul>
+            <li><b>Licenciatura en Nutrición</b><span>Universidad Hispanoamericana, 2014</span></li>
+            <li><b>Colegio de Profesionales en Nutrición de Costa Rica</b><span>Incorporada en 2014</span></li>
+            <li><b>Nutrición Clínica Aplicada al GLP-1</b><span>FNNC, México, 32 horas, 2026</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Experiencia clínica</h3>
+          <ul>
+            <li><b>Casa Club Di'Vin, residencias para adulto mayor</b><span>Nutricionista, 2014 a hoy</span></li>
+            <li><b>Clínica Estética 360</b><span>Nutricionista clínica, 2020 a hoy</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Docencia</h3>
+          <ul>
+            <li><b>ICEC/UCEC</b><span>Directora Académica y docente, 2018 a hoy</span></li>
+            <li><b>Universidad Latina de Costa Rica</b><span>Nutrición y Metabolismo, 2020 a 2023</span></li>
+            <li><b>INA</b><span>Docente acreditada, 2023 a hoy</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{padding:0 0 40px}
+.contact .box{background:var(--olive);border-radius:28px;padding:40px;color:#e8edd0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:30px;align-items:center}
+.contact h2{color:#fff}
+.contact .hand{color:#d6e48a;margin:0}
+.places{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.place{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.place h3{color:#fff;font-size:17px;margin:0}
+.place p{font-size:14.5px;margin:0 0 6px}
+.place a:not(.btn){color:#d6e48a}
+.place .btn{margin-top:auto;min-height:44px;padding:8px 16px;font-size:14.5px;align-self:flex-start}
+@media(max-width:1000px){.contact .box{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.places{grid-template-columns:minmax(0,1fr)}.contact .box{padding:28px 20px}}
+footer{border-top:1px solid var(--line);padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+footer nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;padding:8px 0}
+.soc{display:flex;gap:10px}
+.soc a{width:44px;height:44px;border-radius:50%;background:var(--tint2);display:grid;place-items:center;color:var(--olive)}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:62px;height:62px;border-radius:50%;background:#D71476;color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(215,20,118,.35)}
+</style>
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div class="box">
+      <div>
+        <p class="hand">¡Hablemos!</p>
+        <h2>Escríbame</h2>
+        <p>Elija el lugar y escríbame por WhatsApp. Le respondo personalmente y coordinamos juntos su cita.</p>
+      </div>
+      <div class="places">
+        <div class="place"><h3>Domicilio y centros</h3><p>Dentro de la GAM<br>WhatsApp 8717-8956</p><a class="btn wa" href="https://wa.me/50687178956" target="_blank" rel="noopener">Escribir</a></div>
+        <div class="place"><h3>Clínica Calle Real</h3><p>El Tejar de El Guarco, Cartago. <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Calle%20Real%2C%20El%20Tejar%2C%20El%20Guarco%2C%20Cartago%2C%20Costa%20Rica" target="_blank" rel="noopener">Mapa</a><br>Tel. 2552-6262, WhatsApp 8354-6444</p><a class="btn wa" href="https://wa.me/50683546444" target="_blank" rel="noopener">Escribir</a></div>
+        <div class="place"><h3>Clínica Estética 360</h3><p>Ofiplaza del Este, San Pedro. <a href="https://www.google.com/maps/search/?api=1&query=Ofiplaza%20del%20Este%2C%20San%20Pedro%2C%20Montes%20de%20Oca%2C%20Costa%20Rica" target="_blank" rel="noopener">Mapa</a><br>WhatsApp 6012-4334</p><a class="btn wa" href="https://wa.me/50660124334" target="_blank" rel="noopener">Escribir</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><img src="logo.png" alt="NutriMarth"></a>
+    <nav aria-label="Pie de página"><a href="#servicios">Servicios</a><a href="#centros">Centros</a><a href="#consejos">Consejos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
+    <div class="soc">
+      <a href="https://instagram.com/nutrimarth" target="_blank" rel="noopener" aria-label="Instagram @nutrimarth"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+      <a href="https://tiktok.com/@nutrimarth" target="_blank" rel="noopener" aria-label="TikTok @nutrimarth"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.4 2.3 1.9 3.8 4 4v3c-1.5 0-2.9-.4-4-1.1V15a6 6 0 1 1-6-6v3.1A3 3 0 1 0 13 15V3h3Z"/></svg></a>
+      <a href="https://wa.me/50687178956" target="_blank" rel="noopener" aria-label="WhatsApp 8717-8956"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg></a>
+    </div>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/50687178956" target="_blank" rel="noopener" aria-label="Escríbame al WhatsApp 8717-8956"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg></a>
+
+<script>
+{
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const card = t => `<div class="tip"><h4>${esc(t.titulo)}</h4><p>${esc(t.texto)}</p></div>`;
+  const fill = (id, list) => { document.getElementById(id).innerHTML = (list || []).map(card).join(''); };
+  const fmt = f => {
+    const [y, m, d] = String(f || '').split('-').map(Number);
+    if (!y) return '';
+    return new Date(y, m - 1, d).toLocaleDateString('es-CR', {weekday:'long', day:'numeric', month:'long'});
+  };
+  fetch('tips.json', {cache:'no-store'}).then(r => r.json()).then(data => {
+    fill('am-tips', data.adultoMayor?.consejos); fill('am-glp', data.adultoMayor?.glp1);
+    fill('ad-tips', data.adultos?.consejos); fill('ad-glp', data.adultos?.glp1);
+    document.querySelectorAll('.fecha').forEach(el => el.textContent = fmt(data.fecha));
+  }).catch(() => {
+    ['am-tips','ad-tips'].forEach(id => document.getElementById(id).innerHTML = '<p>Los consejos de hoy no cargaron. Intente de nuevo en un momento.</p>');
+  });
+
+  const svcs = [...document.querySelectorAll('.svc')];
+  svcs.forEach(b => b.addEventListener('click', () => {
+    const open = b.getAttribute('aria-expanded') !== 'true';
+    svcs.forEach(o => { o.setAttribute('aria-expanded', 'false'); document.getElementById(o.getAttribute('aria-controls')).hidden = true; });
+    if (open) { b.setAttribute('aria-expanded', 'true'); const p = document.getElementById(b.getAttribute('aria-controls')); p.hidden = false; }
+  }));
+
+  const tabs = [...document.querySelectorAll('[role=tab]')];
+  const show = id => {
+    tabs.forEach(t => {
+      const on = t.id === id;
+      t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t.id));
+    t.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      const nx = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+      show(nx.id); nx.focus();
+    });
+  });
+  const route = () => {
+    if (location.hash === '#adultos') { show('t-ad'); document.getElementById('consejos').scrollIntoView(); }
+    else if (location.hash === '#adultos-mayores') { show('t-am'); document.getElementById('consejos').scrollIntoView(); }
+  };
+  window.addEventListener('hashchange', route); route();
+}
+</script>
+</body>
+</html>

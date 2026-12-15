@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Casita con techo de teja"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M50 150V82H170V150" fill="#fffdf6"/>
+<path d="M36 86 110 34 184 86Z" fill="#D71476" fill-opacity=".5"/>
+<path d="M36 86 110 34 184 86Z" fill="url(#h)" stroke="none" opacity=".5"/>
+<path d="M36 86 110 34 184 86Z"/>
+<path d="M60 74 H160 M72 64H148 M86 54H134" stroke-width=".7"/>
+<rect x="96" y="104" width="28" height="46" fill="#B4CA34" fill-opacity=".45"/>
+<circle cx="118" cy="128" r="1.6" fill="#2f3324"/>
+<rect x="60" y="98" width="24" height="22" fill="url(#hl)"/><path d="M72 98V120M60 109H84"/>
+<rect x="136" y="98" width="24" height="22" fill="url(#hl)"/><path d="M148 98V120M136 109H160"/>
+<rect x="138" y="44" width="12" height="22" fill="url(#hv)"/>
+<path d="M172 150 c-4 -20 4 -30 10 -36 M182 150 c2 -18 10 -24 16 -28"/>
+<path d="M178.0 128.0 Q178.7 117.2 168.0 110.7 Q168.3 123.2 178.0 128.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M178.0 128.0 Q168.3 123.2 168.0 110.7Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M178.0 128.0 Q178.7 117.2 168.0 110.7 Q168.3 123.2 178.0 128.0Z"/><path d="M178.0 128.0 L168.0 110.7" stroke-width=".8"/><path d="M186.0 122.0 Q196.8 120.8 201.3 109.1 Q189.0 111.6 186.0 122.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M186.0 122.0 Q189.0 111.6 201.3 109.1Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M186.0 122.0 Q196.8 120.8 201.3 109.1 Q189.0 111.6 186.0 122.0Z"/><path d="M186.0 122.0 L201.3 109.1" stroke-width=".8"/><path d="M170.0 138.0 Q164.1 130.5 153.1 131.8 Q160.7 139.9 170.0 138.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M170.0 138.0 Q160.7 139.9 153.1 131.8Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M170.0 138.0 Q164.1 130.5 153.1 131.8 Q160.7 139.9 170.0 138.0Z"/><path d="M170.0 138.0 L153.1 131.8" stroke-width=".8"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

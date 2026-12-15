@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Plato servido con tenedor y cuchillo"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<ellipse cx="110" cy="112" rx="70" ry="30" fill="#fffdf6"/><ellipse cx="110" cy="112" rx="70" ry="30"/>
+<ellipse cx="110" cy="110" rx="50" ry="20" fill="url(#hl)" opacity=".6"/><ellipse cx="110" cy="110" rx="50" ry="20"/>
+<path d="M88 106 c6 -10 20 -10 26 0 c4 -8 16 -8 20 2" fill="#B4CA34" fill-opacity=".5"/>
+<circle cx="98" cy="112" r="6" fill="#D71476" fill-opacity=".75"/><circle cx="98" cy="112" r="6"/>
+<path d="M120 112 c4 -4 12 -4 16 2" fill="#8a5a2b" fill-opacity=".5"/>
+<path d="M28 80v58M22 80v16c0 6 12 6 12 0V80" />
+<path d="M192 80c-8 10 -8 30 0 30v28"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="Tazón con verduras, fruta y huevo"><g fill="none" stroke="#2f3324" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><defs>
+<pattern id="h" width="3.2" height="3.2" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="3.2" stroke="#2f3324" stroke-width=".9"/></pattern>
+<pattern id="hl" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><line x1="0" y1="0" x2="0" y2="5" stroke="#2f3324" stroke-width=".7"/></pattern>
+<pattern id="x" width="3.4" height="3.4" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><path d="M0 0V3.4M0 0H3.4" stroke="#2f3324" stroke-width=".55"/></pattern>
+<pattern id="hv" width="3" height="3" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="3" stroke="#2f3324" stroke-width=".5"/></pattern>
+</defs>
+<path d="M40 92H180C176 130 148 148 110 148C72 148 44 130 40 92Z" fill="#fffdf6"/>
+<path d="M110 92H180C176 130 148 148 110 148Z" fill="url(#hl)" stroke="none"/>
+<path d="M40 92H180C176 130 148 148 110 148C72 148 44 130 40 92Z"/>
+<path d="M48 108c40 8 84 8 124 0" stroke="#B4CA34" stroke-width="3"/>
+<path d="M70.0 90.0 Q63.9 69.2 39.4 64.3 Q48.5 87.6 70.0 90.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M70.0 90.0 Q48.5 87.6 39.4 64.3Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M70.0 90.0 Q63.9 69.2 39.4 64.3 Q48.5 87.6 70.0 90.0Z"/><path d="M70.0 90.0 L39.4 64.3" stroke-width=".8"/><path d="M150.0 90.0 Q171.5 87.6 180.6 64.3 Q156.1 69.2 150.0 90.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M150.0 90.0 Q156.1 69.2 180.6 64.3Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M150.0 90.0 Q171.5 87.6 180.6 64.3 Q156.1 69.2 150.0 90.0Z"/><path d="M150.0 90.0 L180.6 64.3" stroke-width=".8"/><path d="M110.0 88.0 Q118.6 71.9 107.0 54.1 Q98.7 73.6 110.0 88.0Z" fill="#B4CA34" fill-opacity="0.75" stroke="none"/><path d="M110.0 88.0 Q98.7 73.6 107.0 54.1Z" fill="url(#h)" stroke="none" opacity=".8"/><path d="M110.0 88.0 Q118.6 71.9 107.0 54.1 Q98.7 73.6 110.0 88.0Z"/><path d="M110.0 88.0 L107.0 54.1" stroke-width=".8"/>
+<circle cx="92" cy="80" r="9" fill="#D71476" fill-opacity=".75"/><circle cx="92" cy="80" r="9"/>
+<circle cx="128" cy="78" r="8" fill="#e8a33a" fill-opacity=".8"/><circle cx="128" cy="78" r="8"/>
+<ellipse cx="110" cy="74" rx="10" ry="6" fill="#fffdf6"/><circle cx="110" cy="74" r="3.5" fill="#f2b632" stroke="none"/>
+<path d="M20 152 H200" stroke-width=".8"/></g></svg>
